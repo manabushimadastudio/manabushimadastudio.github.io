@@ -99,6 +99,27 @@
       margin-left: 0;
     }
   }
+  .clients-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 18px;
+    padding-block: 5px 1px;
+  }
+  .clients-list li {
+    display: flex;
+    align-items: center;
+    min-height: 22px;
+  }
+  .clients-list .client-logo {
+    display: block;
+    width: auto;
+    height: var(--logo-height, 18px);
+    margin: 0;
+  }
+  .client-name {
+    white-space: nowrap;
+  }
 </style>
 </head>
 <body>
@@ -181,6 +202,36 @@
       <p>manabu shimada is a Psychoacoustic Strategist, Composer, Sound Designer, and co-founder of <a target="_blank" rel="noopener" href="https://landahoystudio.com/">Land ahoy studio</a>, working between London and Tokyo. His practice explores how sound shapes memory, emotion, and brand perception. He has crafted sonic identities for Sony, Bao Bao Issey Miyake, and Swarovski, led the sonic branding for GAC Motor and designed all 48 brand sounds, and exhibited sound art with Es Devlin.</p>
       <p>---</p>
       <p lang="ja">島田学は、ロンドンと東京を拠点に活動する音響心理学ストラテジスト、作曲家、サウンドデザイナーであり、<a target="_blank" rel="noopener" href="https://landahoystudio.com/">Land ahoy studio</a>の共同創業者である。音が記憶、感情、ブランド認知に与える影響を探究し、Sony、Bao Bao Issey Miyake、Swarovskiのソニック・アイデンティティ、GAC Motorのソニックブランディングおよびブランド全体にわたる48音のサウンドデザイン、Es Devlinとのサウンドアート作品などを手がけている。</p>
+
+      <section aria-labelledby="clients-heading" id="clients">
+        <h2 id="clients-heading">Clients</h2>
+        <ul class="clients-list" role="list">
+          <li><img class="client-logo" src="client-marks/audi.svg" alt="AUDI"></li>
+          <li><img class="client-logo" src="client-marks/baobao.svg" alt="Bao Bao Issey Miyake" style="--logo-height: 22px;"></li>
+          <li><img class="client-logo" src="client-marks/beams.svg" alt="BEAMS" style="--logo-height: 20px;"></li>
+          <li><img class="client-logo" src="client-marks/bridgestone.svg" alt="Bridgestone" style="--logo-height: 11px;"></li>
+          <li><img class="client-logo" src="client-marks/champion.svg" alt="Champion" style="--logo-height: 17px;"></li>
+          <li><img class="client-logo" src="client-marks/charles-keith.svg" alt="Charles &amp; Keith" style="--logo-height: 10px;"></li>
+          <li><img class="client-logo" src="client-marks/eden-project.svg" alt="Eden Project" style="--logo-height: 21px;"></li>
+          <li><span class="client-name">ENFÖLD</span></li>
+          <li><span class="client-name">Es Devlin</span></li>
+          <li><img class="client-logo" src="client-marks/fujitsu.svg" alt="Fujitsu" style="--logo-height: 21px;"></li>
+          <li><img class="client-logo" src="client-marks/gac.svg" alt="GAC Motor" style="--logo-height: 9px;"></li>
+          <li><img class="client-logo" src="client-marks/hitachi.svg" alt="Hitachi" style="--logo-height: 12px;"></li>
+          <li><img class="client-logo" src="client-marks/nike.svg" alt="Nike" style="--logo-height: 17px;"></li>
+          <li><img class="client-logo" src="client-marks/philips.svg" alt="Philips" style="--logo-height: 14px;"></li>
+          <li><img class="client-logo" src="client-marks/pioneer.svg" alt="Pioneer" style="--logo-height: 13px;"></li>
+          <li><span class="client-name">Serpentine Galleries</span></li>
+          <li><img class="client-logo" src="client-marks/shimadzu.svg" alt="Shimadzu" style="--logo-height: 15px;"></li>
+          <li><img class="client-logo" src="client-marks/snowpeak.svg" alt="Snow Peak"></li>
+          <li><img class="client-logo" src="client-marks/sony.svg" alt="Sony" style="--logo-height: 14px;"></li>
+          <li><span class="client-name">Sony Honda Mobility</span></li>
+          <li><img class="client-logo" src="client-marks/swarovski.svg" alt="Swarovski" style="--logo-height: 12px;"></li>
+          <li><img class="client-logo" src="client-marks/toyota.svg" alt="Toyota" style="--logo-height: 15px;"></li>
+          <li><img class="client-logo" src="client-marks/uniqlo.svg" alt="Uniqlo" style="--logo-height: 19px;"></li>
+          <li><img class="client-logo" src="client-marks/va.svg" alt="V&amp;A" style="--logo-height: 19px;"></li>
+        </ul>
+      </section>
     </div>
   </aside>
 
